@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "68b9a0d0c5206637",
+    "type": "split",
+    "children": [
+      {
+        "id": "5e67a80dc8642353",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9ec0e4309eafca62",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f248086f0e3e9180",
+    "type": "split",
+    "children": [
+      {
+        "id": "24ed3ec0e33db2ba",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "37b95eb396f8159e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "9ac1e8d489fca3be",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "a8fc8feaa2bf558d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "69a5e9bb8a42c4e2",
+    "type": "split",
+    "children": [
+      {
+        "id": "2946c3c293d73b71",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c1329f61d4218ea5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "94533712f85e4f67",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "e18557d19b7bee11",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "1f62ed14c9fb31fd",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "ce088f1af318f906",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "1de56585e8e46c93",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {},
+              "icon": "lucide-file-signature",
+              "title": "脚注"
+            }
+          },
+          {
+            "id": "48b568404e4affd2",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {},
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "horizontal",
+    "width": 565.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "publish:发布更改": false,
+      "workspaces:管理工作区布局": false,
+      "audio-recorder:开始/结束录音": false,
+      "random-note:开始漫游笔记": false,
+      "zk-prefixer:创建时间戳笔记": false,
+      "markdown-importer:打开 Markdown 格式转换器": false,
+      "realclaudian:Open Claudian": false
+    }
+  },
+  "active": "9ec0e4309eafca62",
+  "lastOpenFiles": [
+    "Kevin 的开发者知识迭代机制.md",
+    "wiki/index.md",
+    "wiki/syntheses/RAG 与持久化知识库的区别.md",
+    "wiki/sources/什么是检索增强生成（RAG）.md",
+    "AGENTS.md",
+    "raw/README.md",
+    "templates/概念.md",
+    "wiki/concepts/检索增强生成（RAG）.md",
+    "templates/综合分析.md",
+    "templates/主题.md",
+    "templates/来源摘要.md",
+    "Clippings/Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer.md",
+    "Clippings/从 LLM 到 Agent Skill，一期视频带你打通底层逻辑！.md",
+    "Clippings/使用Python构建RAG系统 —— 用代码还原 RAG系统的每个细节.md",
+    "Clippings/RAG 工作机制详解——一个高质量知识库背后的技术全流程.md",
+    "Clippings",
+    "wiki/syntheses/Kevin 的知识库迭代机制.md",
+    "wiki/log.md",
+    "wiki/entities/IBM 技术频道.md",
+    "raw/articles/What is Retrieval-Augmented Generation (RAG)_.md",
+    "raw/assets/Recording 20260607184114.m4a",
+    "未命名.base",
+    "llm-wiki.md",
+    "wiki/syntheses",
+    "wiki/topics/大语言模型的知识增强.md",
+    "wiki/topics",
+    "wiki/entities",
+    "wiki/concepts",
+    "wiki/sources",
+    "raw/assets",
+    "raw/data",
+    "templates/实体.md",
+    "wiki/实体/IBM 技术频道.md",
+    "wiki/综合分析/RAG 与持久化知识库的区别.md",
+    "wiki/来源摘要/什么是检索增强生成（RAG）.md",
+    "wiki/概念/检索增强生成（RAG）.md"
+  ]
+}
