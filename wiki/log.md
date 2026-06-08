@@ -1,8 +1,10 @@
 ---
 类型: 日志
 创建日期: 2026-06-07
-更新日期: 2026-06-07
+更新日期: 2026-06-08
 状态: 稳定
+tags:
+  - AI整理
 ---
 
 # 知识库日志
@@ -17,7 +19,7 @@
 
 ## [2026-06-07] 摄取 | 什么是检索增强生成（RAG）
 
-- 将原始剪藏归档至 [[raw/articles/What is Retrieval-Augmented Generation (RAG)_]]。
+- 将原始剪藏归档至 [[raw/videos/What is Retrieval-Augmented Generation (RAG)_]]。
 - 创建来源摘要：[[wiki/sources/什么是检索增强生成（RAG）]]。
 - 创建概念页：[[wiki/concepts/检索增强生成（RAG）]]。
 - 曾创建发布频道实体页，后在开发者知识库精简中删除。
@@ -44,3 +46,52 @@
 - 将页面状态简化为草稿、验证中、稳定和过时，不再维护成熟度与置信度。
 - 将轻量健康检查频率从每 5 次摄取调整为每 10 次摄取。
 - 更新 [[AGENTS]]、模板、现有 RAG 页面和 [[wiki/index]]。
+
+## [2026-06-08] 摄取 | Clippings 首批资料
+
+- 确认根目录 `Clippings/` 为今后网页和视频剪藏的统一入口，摄取后保留原位。
+- 摄取 [[raw/videos/RAG 工作机制详解——一个高质量知识库背后的技术全流程]] 与 [[raw/videos/使用Python构建RAG系统 —— 用代码还原 RAG系统的每个细节]]，创建 [[wiki/sources/RAG 工作机制与 Python 最小实现]]。
+- 摄取 [[raw/videos/Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer]]，创建 [[wiki/sources/Learn RAG From Scratch]]。
+- 摄取 [[raw/videos/从 LLM 到 Agent Skill，一期视频带你打通底层逻辑！]]，创建 [[wiki/sources/从 LLM 到 Agent Skill]]。
+- 创建 [[wiki/concepts/Agent、Tool、MCP 与 Skill]] 和 [[wiki/syntheses/RAG 工程学习路线]]。
+- 新建 [[Clippings/README|Clippings 使用说明]] 和 [[wiki/ingest-registry|摄取登记表]]。
+- 更新 [[wiki/concepts/检索增强生成（RAG）]]、[[wiki/topics/大语言模型的知识增强]]、[[AGENTS]] 和 [[wiki/index]]。
+
+## [2026-06-08] 归档 | 已摄取的 Clippings
+
+- 将 4 个已经完成摄取和验证的剪藏移出 `Clippings/`。
+- `Clippings/` 今后只保留待处理或待补充资料。
+- 将默认流程调整为“摄取 → 验证 → 归档”，不永久删除原始资料。
+- 更新 [[wiki/ingest-registry|摄取登记表]]、来源摘要和 [[AGENTS]]。
+
+## [2026-06-08] 优化 | 按来源类型归档
+
+- 新增 `raw/videos/`，用于视频页面剪藏、字幕和文字稿。
+- 将现有 5 个 YouTube 剪藏从 `raw/articles/` 调整到 `raw/videos/`。
+- 规定文章、视频、论文、书籍、笔记、数据和附件分别进入对应目录。
+- 更新来源链接、[[wiki/ingest-registry|摄取登记表]]、[[AGENTS]] 和相关说明。
+
+## [2026-06-08] 优化 | 高质量对话自动沉淀
+
+- 经用户授权，将日常高质量对话纳入知识迭代来源。
+- 规定可复用心智模型、概念边界、工程经验、实践反馈和纠错可以主动写回知识库。
+- 普通闲聊、一次性操作、重复内容和未经支持的猜测不保存。
+- 将“LLM 与 Agent 的区别”补充到 [[wiki/concepts/Agent、Tool、MCP 与 Skill]]。
+- 更新 [[AGENTS]] 和 [[Kevin 的开发者知识迭代机制]]。
+
+## [2026-06-08] 优化 | 关系图谱按形成方式着色
+
+- 为 Wiki 页面增加互斥标签：`#AI整理` 和 `#共同探讨`。
+- 蓝色表示主要由资料摄取和大语言模型整理形成。
+- 橙色表示由 Kevin 与大语言模型通过对话共同形成。
+- 混合页面以主要形成方式判断；若用户的判断或反馈实质改变页面，则优先标记为共同探讨。
+- 原始资料和未分类系统文件保留默认灰色。
+
+## [2026-06-08] 检查 | 全库健康检查
+
+- 检查目录职责、索引覆盖、双向链接、正式页面元数据、形成标签、重复标题、归档位置和时效性说明。
+- 未发现正式 Wiki 断链、孤立页面、索引漏项或重复知识页面。
+- 将 [[wiki/syntheses/Kevin 的开发者知识迭代机制]] 从根目录移入综合分析目录，并移除首页中的重复入口。
+- `Clippings/` 当前没有待处理资料；5 份视频原始资料均位于 `raw/videos/`，其中 4 份来自已登记的 Clippings 摄取批次，1 份为早期导入资料。
+- 当前主要知识债务是缺少实际代码实验和项目验证，因此相关技术页面继续保持“验证中”状态。
+- Wiki 页面形成标签符合规则；关系图谱颜色配置仍需在 Obsidian 关闭或重启后完成应用验证。

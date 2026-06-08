@@ -8,13 +8,15 @@
 发布日期: 2023-08-23
 技术领域: 人工智能
 适用版本: 通用概念
+tags:
+  - AI整理
 ---
 
 # 什么是检索增强生成（RAG）
 
 ## 来源
 
-- 原始资料：[[raw/articles/What is Retrieval-Augmented Generation (RAG)_|What is Retrieval-Augmented Generation (RAG)?]]
+- 原始资料：[[raw/videos/What is Retrieval-Augmented Generation (RAG)_|What is Retrieval-Augmented Generation (RAG)?]]
 - 原始视频：[YouTube](https://www.youtube.com/watch?v=T-D1OfcDW1M)
 - 发布者：IBM Technology
 - 主讲人：Marina Danilevsky，IBM Research 高级研究科学家

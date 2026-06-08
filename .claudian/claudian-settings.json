@@ -48,7 +48,9 @@
       "reasoningSummary": "detailed",
       "environmentVariables": "",
       "environmentHash": "",
-      "installationMethodsByHost": {},
+      "installationMethodsByHost": {
+        "device:04da479f-f1d3-41fb-9f64-2571ffd55ab0": "native-windows"
+      },
       "wslDistroOverridesByHost": {}
     },
     "opencode": {
